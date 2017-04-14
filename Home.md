@@ -1,31 +1,31 @@
-cmr config file tem0plate
+# cmr config file template
 
 
-[credentials]
-provider = ***
-username = ******
-password = ******
-client_id = ******
-echo_token = ******
+``````[credentials]`````` <br>
+``````provider = *****`````` <br>
+``````username = ******``````<br>
+``````password = ******``````<br>
+``````client_id = ******``````<br>
+``````echo_token = ******``````<br>
 
-# Please note cmr_host and request_token_url links point to test environment.
+************# Please note cmr_host and request_token_url links point to test environment.************
 
-[request]
-request_token_url = https://api-test.echo.nasa.gov/echo-rest/tokens/ 
-content_type = application/echo10+xml
-cmr_host = cmr.uat.earthdata.nasa.gov 
-ingest_url = https://%(cmr_host)s/ingest/providers/
-page_size = 50
-search_granule_url = https://%(cmr_host)s/search/granules
-search_collection_url = https://%(cmr_host)s/search/collections
+``````[request]``````<br>
+``````request_token_url = https://api-test.echo.nasa.gov/echo-rest/tokens/ ``````<br>
+``````content_type = application/echo10+xml``````<br>
+``````cmr_host = cmr.uat.earthdata.nasa.gov ``````<br>
+``````ingest_url = https://%(cmr_host)s/ingest/providers/``````<br>
+``````page_size = 50``````<br>
+``````search_granule_url = https://%(cmr_host)s/search/granules``````<br>
+``````search_collection_url = https://%(cmr_host)s/search/collections``````<br>
 
-[metadata]
-metadata_api_url = 
-metadata_api_key = 
+``````[metadata]``````<br>
+``````metadata_api_url = ``````<br>
+``````metadata_api_key = ``````<br>
 
-[restapi]
-REST_HOST_URL = ************************/
-WR_API_KEY = ********************************
-DATABASENAME = *************
-SCHEMA = ********
+``````[restapi]``````<br>
+``````REST_HOST_URL = ************************/``````<br>
+``````WR_API_KEY = ********************************``````<br>
+``````DATABASENAME = *************``````<br>
+``````SCHEMA = ********``````<br>
 
