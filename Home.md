@@ -19,6 +19,8 @@
 ``````search_granule_url = https://%(cmr_host)s/search/granules``````<br>
 ``````search_collection_url = https://%(cmr_host)s/search/collections``````<br>
 
+
+# This scetion is to generate xml metadata from a databse using reast api to ingest to cmr
 ``````[metadata]``````<br>
 ``````metadata_api_url = ``````<br>
 ``````metadata_api_key = ``````<br>
